@@ -172,10 +172,10 @@
                             <p class="personal-project-card__summary">{{ project.summary }}</p>
                             <p class="personal-project-card__details">{{ project.details }}</p>
                             <div class="personal-project-gallery-shell">
-                                <div class="personal-project-gallery" id="smartNotesGallery-{{ loop.index0 }}" role="region" aria-label="Smart Notes screenshots. Scroll horizontally to see all five." tabindex="0">
+                                <div class="personal-project-gallery" id="projectGallery-{{ loop.index0 }}" role="region" aria-label="{{ project.title }} screenshots. Scroll horizontally to see all {{ project.screenshots|length }}." tabindex="0">
                                     {% for screenshot in project.screenshots %}
                                     <figure class="personal-project-shot">
-                                        <div class="personal-project-shot__device personal-project-shot__device--s25-ultra" aria-label="Samsung Galaxy S25 Ultra style frame">
+                                        <div class="personal-project-shot__device personal-project-shot__device--s25-ultra{% if project.frame_style == 'parking' %} personal-project-shot__device--parking{% endif %}" aria-label="Samsung Galaxy S25 Ultra style frame">
                                             <span class="personal-project-shot__side-key personal-project-shot__side-key--volume" aria-hidden="true"></span>
                                             <span class="personal-project-shot__side-key personal-project-shot__side-key--power" aria-hidden="true"></span>
                                             <img src="{{ url_for('static', filename=screenshot.file) }}" alt="{{ screenshot.alt }}" loading="lazy">
@@ -185,18 +185,21 @@
                                     {% endfor %}
                                 </div>
                                 <div class="personal-project-gallery-toolbar">
-                                    <p class="personal-project-gallery-hint">Swipe, scroll, or use the arrows to browse all five screens.</p>
+                                    <p class="personal-project-gallery-hint">Swipe, scroll, or use the arrows to browse all {{ project.screenshots|length }} screens.</p>
                                     <div class="personal-project-gallery-controls" role="group" aria-label="Screenshot gallery controls">
-                                        <button class="personal-project-gallery-button" type="button" data-gallery-target="smartNotesGallery-{{ loop.index0 }}" data-gallery-direction="-1" aria-label="Previous screenshots">←</button>
-                                        <button class="personal-project-gallery-button" type="button" data-gallery-target="smartNotesGallery-{{ loop.index0 }}" data-gallery-direction="1" aria-label="Next screenshots">→</button>
+                                        <button class="personal-project-gallery-button" type="button" data-gallery-target="projectGallery-{{ loop.index0 }}" data-gallery-direction="-1" aria-label="Previous screenshots">←</button>
+                                        <button class="personal-project-gallery-button" type="button" data-gallery-target="projectGallery-{{ loop.index0 }}" data-gallery-direction="1" aria-label="Next screenshots">→</button>
                                     </div>
                                 </div>
                             </div>
                             <h4 class="personal-project-card__features-heading">Key features</h4>
-                            <ul class="tag-list personal-project-card__features" aria-label="Smart Notes features">
+                            <ul class="tag-list personal-project-card__features" aria-label="{{ project.title }} features">
                                 {% for feature in project.features %}<li class="tag">{{ feature }}</li>{% endfor %}
                             </ul>
-                            <p class="personal-project-card__link-note">Live and deployed · Access is currently invite-only</p>
+                            {% if project.url %}
+                            <p class="personal-project-card__link-note"><a href="{{ project.url }}" target="_blank" rel="noopener noreferrer">Open live app <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+                            {% endif %}
+                            <p class="personal-project-card__link-note">{{ project.link_note }}</p>
                         </article>
                         {% endfor %}
                     </div>

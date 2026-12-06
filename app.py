@@ -98,10 +98,28 @@ DATA = {
     "personal_projects_intro": "Independent apps and experiments built around problems I find interesting.",
     "personal_projects": [
         {
+            "title": "Find my parking spot",
+            "status": "Live",
+            "summary": "A walking-route finder built to solve a daily problem for me and fellow cab commuters at Walmart’s Bengaluru office: finding our cab in the basement parking area.",
+            "details": "With around 600 parking spots numbered in no clear pattern, finding a cab can be tricky. Choose your lift and spot number to see a walking route through Basement 2 at Prestige Tech Pacific.",
+            "frame_style": "parking",
+            "features": ["Lift-to-spot walking routes", "Searchable parking spot numbers", "Spot-to-spot routes", "Focused route & whole-map views", "Shareable route links", "Mobile-friendly web app"],
+            "url": "https://itsvikas.github.io/parking_spot_pages/",
+            "link_note": "Live · Open in your browser",
+            "screenshots": [
+                {"file": "img/parking/choose-route.jpg", "alt": "Parking finder route selection with Pacific lifts and a parking spot number", "caption": "Choose your lift and cab’s spot"},
+                {"file": "img/parking/lift-to-cab.jpg", "alt": "Blue walking route from Pacific 1 lifts to parking spot 222", "caption": "Follow the route to your cab"},
+                {"file": "img/parking/whole-map.jpg", "alt": "Whole basement map showing three lift areas and a highlighted route", "caption": "Get your bearings on the whole map"},
+                {"file": "img/parking/spot-to-spot.jpg", "alt": "Walking route from parking spot 2 to spot 222", "caption": "Navigate between parking spots"},
+                {"file": "img/parking/another-lift.jpg", "alt": "Walking route from Pacific 2 lifts to parking spot 222", "caption": "Start from any Pacific lift area"},
+            ],
+        },
+        {
             "title": "Smart Notes",
-            "status": "Live & deployed",
+            "link_note": "Live · Access is currently invite-only",
+            "status": "Live",
             "summary": "A personal notes app for finding, organizing, and exploring your knowledge from web and mobile.",
-            "details": "Search semantically, chat with your notes, summarize ideas, and keep your notes portable with import and export. It’s live and deployed, with access currently by invitation.",
+            "details": "Search semantically, chat with your notes, summarize ideas, and keep your notes portable with import and export. It’s live, with access currently by invitation.",
             "features": ["Semantic search", "Import & export notes", "Chat with your notes", "Summarize notes", "Automatic tagging", "Web and Mobile app"],
             "screenshots": [
                 {"file": "img/smart-notes/notes-overview.jpg", "alt": "Smart Notes home screen showing a searchable grid of colorful notes", "caption": "Search and browse your notes"},
