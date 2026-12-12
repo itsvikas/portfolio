@@ -101,9 +101,9 @@ DATA = {
             "title": "Find my parking spot",
             "status": "Live",
             "summary": "A walking-route finder built to solve a daily problem for me and fellow cab commuters at Walmart’s Bengaluru office: finding our cab in the basement parking area.",
-            "details": "With around 600 parking spots numbered in no clear pattern, finding a cab can be tricky. Choose your lift and spot number to see a walking route through Basement 2 at Prestige Tech Pacific.",
+            "details": "With around 600 parking spots numbered in no clear pattern, finding a cab can be tricky. Choose your lift and spot number to see a walking route through Basement 2 at Prestige Tech Pacific. Used by thousands of people.",
             "frame_style": "parking",
-            "features": ["Lift-to-spot walking routes", "Searchable parking spot numbers", "Spot-to-spot routes", "Focused route & whole-map views", "Shareable route links", "Mobile-friendly web app"],
+            "features": ["Lift-to-spot walking routes", "Searchable parking spot numbers", "Spot-to-spot routes", "Focused route & whole-map views", "Mobile-friendly web app"],
             "url": "https://itsvikas.github.io/parking_spot_pages/",
             "link_note": "Live · Open in your browser",
             "screenshots": [
