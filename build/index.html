@@ -503,5 +503,16 @@
         <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" hidden>↑</button>
     </div>
     <script src="static/js/main.js" defer></script>
+    <script>
+        window.addEventListener('load', function () {
+            if (location.hostname !== 'itsvikas.github.io') return;
+            const beacon = document.createElement('script');
+            beacon.type = 'module';
+            beacon.async = true;
+            beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+            beacon.setAttribute('data-cf-beacon', JSON.stringify({ token: '7faaf56210494f3da48f275211a05d21', spa: false }));
+            document.body.append(beacon);
+        }, { once: true });
+    </script>
 </body>
 </html>
